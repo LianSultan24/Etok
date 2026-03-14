@@ -1,0 +1,53 @@
+name: etok_customer_app
+description: "ETOK Car Air Conditioning Services - Customer App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter 
+
+  # UI
+  cupertino_icons: ^1.0.2
+
+  # HTTP & API
+  http: ^1.2.0
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  # Date & Calendar
+  table_calendar: ^3.0.9
+  intl: ^0.18.1
+
+  # ✅ OpenStreetMap (flutter_map) - LIBRE ug walay billing!
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.0
+
+  # Location
+  geolocator: ^10.1.0
+
+    # ✅ Para ma-tap ang phone, email, ug map
+  url_launcher: ^6.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets
+  assets:
+    - assets/images/logo.png
+    - assets/images/background.png
+    - assets/images/ac_cleaning.png
+    - assets/images/consultation_repair.png
+    - assets/images/freon_recharge.png
+    - assets/images/ac_installation.png
+    - assets/images/about-bg.png
